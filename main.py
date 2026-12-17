@@ -1,6 +1,8 @@
 def main():
-    print("Geometry Game is running!")
-    print(10 / 0)
+    width = 4
+    height = 5
+    area = width + height
+    print(f"Rectangle area: {area}")
 
 
 if __name__ == "__main__":
