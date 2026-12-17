@@ -1,4 +1,4 @@
-def main():
+def main()
     print("Geometry Game is running!")
 
 
